@@ -2,7 +2,7 @@
 
 Interactive BI dashboard built with Streamlit and Plotly, analyzing Superstore sales data.
 
-🔗 **Live App:** _(will be added after deployment)_
+🔗 **Live App:** [bodanour-bi-dashboard.streamlit.app](https://bodanour-bi-dashboard.streamlit.app)
 
 ## Features
 - 4 sidebar filters (date range, region, category, segment) with empty-state handling
@@ -20,7 +20,10 @@ streamlit run app.py
 ```
 
 ## Screenshots
-_(will be added)_
+## Screenshots
+![Overview](screenshots/overview.png)
+![Charts](screenshots/charts.png)
+![Relationship](screenshots/relationship.png)
 
 ## Business Recommendations
 _(will be added)_

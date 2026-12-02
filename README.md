@@ -20,7 +20,6 @@ streamlit run app.py
 ```
 
 ## Screenshots
-## Screenshots
 ![Overview](screenshots/overview.png)
 ![Charts](screenshots/charts.png)
 ![Relationship](screenshots/relationship.png)
@@ -41,4 +40,4 @@ streamlit run app.py
    Sales peak every November-December, with the highest peak in late 2018. Build
    inventory and marketing capacity ahead of Q4. Meanwhile, review low performers
    (Fasteners, Labels, Envelopes, Art; each under $30K) for bundling with top
-   sellers or phasing out to free up shelf space and working capital.
+   sellers or phasing out to free up shelf space and working capital
